@@ -2,10 +2,442 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://raw.githubusercontent.com/bestbestjob/web3rss/gh-pages/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-07T06:51:45.541Z</updated>
+    <updated>2026-12-08T10:11:50.128Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://raw.githubusercontent.com/bestbestjob/web3rss/gh-pages/index.html"/>
     <link rel="self" href="https://raw.githubusercontent.com/bestbestjob/web3rss/gh-pages/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[《七夜怪談》小男孩演員現在是美國國會律師，詰問黃仁勳好幾個小時]]></title>
+        <id>https://www.blocktempo.com/?p=570010</id>
+        <link href="https://www.blocktempo.com/ring-child-actor-david-dorfman-house-counsel-questioned-jensen-huang/"/>
+        <updated>2026-12-08T10:01:30.000Z</updated>
+        <summary type="html"><![CDATA[美國恐怖片《七夜怪談西洋篇》的童星 David Dorfman，現在是眾議院中共問題特設委員會的法律總顧問兼副 […]
+《七夜怪談》小男孩演員現在是美國國會律師，詰問黃仁勳好幾個小時〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
+        <author>
+            <name>Mickey帽鼠</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【英文长推】Zcash 十年：开发团队、治理变迁与资本流向]]></title>
+        <id>https://www.chainfeeds.xyz/feed/detail/958adcf1-d9a0-4fbc-b0ac-a3000496732b</id>
+        <link href="https://www.chainfeeds.xyz/feed/detail/958adcf1-d9a0-4fbc-b0ac-a3000496732b"/>
+        <updated>2026-12-08T09:26:58.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Chainfeeds 导读：</strong></p><p>下一次考验将在 2028 年 11 月到来，届时现有资助机制将到期，社区必须通过公开讨论，决定是否继续为协议开发提供资金。</p>
+<p><strong>文章来源：</strong></p><p><a href="https://x.com/Riulexi/status/2130210856051056899">https://x.com/Riulexi/status/2130210856051056899</a></p>
+<p><strong>文章作者：</strong></p><p>Riu</p><hr><h3>观点：</h3><p style="white-space: pre-wrap"><strong>Riu：</strong>2026 年 1 月 7 日，Electric Coin Company（ECC）的整个开发团队集体辞职，包括首席执行官 Josh Swihart、首席科学家 Chelsea Komlo 及工程师，涉及约 12 至 25 人。争议的核心在于钱包业务。Swihart 希望将公司于 2024 年推出的旗舰钱包 Zashi 拆分为一家独立的营利性公司，以便引入外部资本。但持有 ECC 的非营利慈善组织 Bootstrap 董事会拒绝了这一提议，认为其作为免税慈善机构的职责不允许这样做，并修改了雇佣条款。Swihart 将此称为「变相解雇」，并指责董事会恶意破坏治理，而董事会则表示，这只是一场围绕 Zashi 私有化的重组争议。消息传出后，ZEC 下跌约 7% 至 20%，但网络本身并未受到影响，区块仍在持续生成。原开发团队并未解散，而是在当月成立了一家新公司，最初名为 cashZ，数周后更名为 Zcash Open Development Lab（ZODL），原钱包也于 2026 年 2 月更名为 Zodl。2026 年 3 月 9 日，ZODL 宣布完成超过 2500 万美元的种子轮融资，投资者包括 Paradigm、a16z crypto、Winklevoss Capital、Coinbase Ventures、Cypherpunk Technologies、Maelstrom、Chapter One、Balaji Srinivasan、David Friedberg、Haseeb Qureshi、Mert 和 James Nicholas 等。据报道，仅 Cypherpunk Technologies 一家就投资了 500 万美元。原 ECC 保留了法律实体，但已不再拥有开发团队。
+
+Zcash 目前没有统一的总部，而是由五个独立团队共同推进。ZODL 由 Josh Swihart 领导的原 ECC 团队组成，负责核心协议开发和 Zodl 钱包。据该团队披露，自 2024 年以来，该钱包推动隐私资金池规模增长超过 400%，自 2025 年 10 月以来处理了超过 6 亿美元的 ZEC 兑换交易。Zcash 基金会成立于 2017 年 3 月，负责维护 Rust 节点客户端 Zebra，在原有 zcashd 于 2026 年 7 月停止运行后，Zebra 已成为 Zcash 的主要节点客户端。基金会还负责开发 FROST 门限签名技术，以及替代 zcashd 的 Zaino 和 Zallet 技术栈。Shielded Labs 于 2023 年 12 月成立，是首个从未获得区块奖励资助的 Zcash 组织，其开发的网络可持续性机制已随 2026 年 11 月 6 日的 NU7 升级上线，目前还在推进后量子隐私资金池项目 Epoch，预计于 2027 年 1 月底前确定技术架构。Project Tachyon 和 Zakura 由 Zcash 联合创始人、首位工程师 Sean Bowe 领导。Tachyon 通过递归证明和隐私同步技术实现扩容，目标是每秒处理数千笔隐私交易，长期目标约为每秒 5 万笔。Zakura 则是基于 Zebra 分叉开发、以性能为重点的 Rust 全节点客户端。Valar Group 由 Osmosis 联合创始人 Dev Ojha 领导，与其他团队共同维护 Zakura，并开发隐私持币者投票机制，使 ZEC 持有者能够在不公开投票选择的情况下参与资金分配决策。
+
+2024 年 11 月，Zcash 停止向开发机构直接分配区块奖励。根据 ZIP-1015，区块奖励的 80% 分配给矿工，8% 用于社区资助，剩余 12% 则存入一个在后续升级前无法动用的链上锁定资金池。2025 年 11 月 24 日，ZIP-1016 随 NU6.1 升级生效，将该资金池转变为由持币者控制的基金。目前，80% 的区块奖励分配给矿工，8% 用于社区资助，12% 进入由 ZEC 持有者投票决定资金用途的基金，投票至少需要 42 万枚 ZEC 参与。ECC 和 Zcash 基金会不再自动获得区块奖励。截至 2026 年 9 月，两个资助计划的金库合计持有约 20 万枚 ZEC 和数百万美元现金。Zooko 指出，仅资助计划金库的价值就在 2026 年从不足 700 万美元增长至约 4000 万美元。2026 年 10 月下旬，Sean Bowe、Zooko 和 Jason McGee 提出一项草案，建议停止向资助计划自动分配 8% 的区块奖励，转而将其锁定在「未来开发与法律辩护基金」中，并将资助金库中的 5 万枚 ZEC 转入网络可持续性机制。现行资金分配机制将在预计于 2028 年 11 月发生的第三次减半时到期。</p><a href="https://x.com/Riulexi/status/2130210856051056899">内容来源</a><p><a href="https://chainfeeds.substack.com"><img width="100%" src="https://images.chainfeeds.xyz/image/6433ea2e3c11f.png" alt="https://chainfeeds.substack.com"/></a></p>]]></summary>
+        <author>
+            <name>ChainFeeds精选</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[抓不到 AI 作弊？首爾公務員考試超高分暴增 16 倍]]></title>
+        <id>https://www.blocktempo.com/?p=569999</id>
+        <link href="https://www.blocktempo.com/seoul-civil-service-exam-top-scores-surge-ai-cheating-undetected/"/>
+        <updated>2026-12-08T09:09:12.000Z</updated>
+        <summary type="html"><![CDATA[今年首爾市 7 級公務員考試，95 分以上的考生從 4 人增加到 65 人，應考人數只多 8.5%。首爾市議員 […]
+抓不到 AI 作弊？首爾公務員考試超高分暴增 16 倍〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
+        <author>
+            <name>Mickey帽鼠</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【长推】以太坊执行层要换后量子签名了，Vitalik 说协议改动很小，难点在钱包]]></title>
+        <id>https://www.chainfeeds.xyz/feed/detail/75fe14aa-561f-4f36-9e46-575be7a698b6</id>
+        <link href="https://www.chainfeeds.xyz/feed/detail/75fe14aa-561f-4f36-9e46-575be7a698b6"/>
+        <updated>2026-12-08T08:33:34.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Chainfeeds 导读：</strong></p><p>钱包团队的工作最重。要把验证逻辑写成合约，把常用账户抽象功能内置进去，还要照顾 mempool 和 FOCIL 的规则。</p>
+<p><strong>文章来源：</strong></p><p><a href="https://x.com/ETHPanda_Org/status/2130201378631082410">https://x.com/ETHPanda_Org/status/2130201378631082410</a></p>
+<p><strong>文章作者：</strong></p><p>ETHPanda</p><hr><h3>观点：</h3><p style="white-space: pre-wrap"><strong>ETHPanda：</strong>以太坊今天的 EOA 交易必须带一个 secp256k1 的 ECDSA 签名。这个检查写在协议里，账户自己没有发言权。想换签名方案，过去只能改协议。EIP-8141（Frame Transaction，帧交易，Draft）换了个做法。它定义了一种新交易类型 0x06，把一笔交易拆成若干 frame（帧，每个帧是一次合约调用），分别负责验证这笔交易，批准支付 gas，以及执行用户的实际操作。frame 有三种 mode，DEFAULT、VERIFY 和 SENDER，另外新增了一条指令 APPROVE。关键在于 VERIFY。验证逻辑由 frame 里的合约代码决定，账户想用什么签名方案，就写什么方案。签名算法的选择从协议层挪到了账户层，协议不需要为每一种新算法各开一条规则。8141 的动机第一条写得很直白，「为今天基于椭圆曲线的交易认证提供一条原生的、通往后量子安全体系的出口」。它同时让账户和 ECDSA 密钥解绑，可以原生换密钥，支持原生批量调用，也提供不依赖第三方 relayer（中继者）的付费方式。EIP 里说，这样就实现了账户抽象（account abstraction）最初的设想，账户就是一个带代码的地址。所以协议这边需要的是 8141 加上少量配套 EIP。Vitalik 列了两项，一项是能永久给已有账户设置代码的方式，比如 SETCODEFROM，另一项是 leanSPHINCS frame。
+
+EIP-8298（SETCODEFROM，Draft，作者 Liyi Guo 等）新增一条 EVM 指令，让当前账户采用一个已经部署的合约的代码哈希。它有两个用途。一是代码复用，省掉部署费。二是给 EOA 一条关闭 ECDSA 交易权限的迁移路径。流程分两步。迁移代码先写进账户自己的钱包状态，包括后量子钱包的状态，然后账户采用正式的钱包代码。之后这个账户由钱包代码控制。为什么这样就关死了？账户此时有的是普通代码，并不是 EIP-7702 的委托标记。按 EIP-3607，用 ECDSA 签名的交易不再有效，EIP-7702 也没法再重新委托。账户之后仍然能通过钱包代码自己的升级逻辑继续升级。和 7702 的区别值得单独说。7702 是给 EOA 挂一个委托，指向某段代码，但原私钥依然有效，依然能为这个账户签交易。SETCODEFROM 这条路是把旧 ECDSA 私钥的交易权限永久关掉。这就回到开头那句话。把资产转到一个新钱包，老账户变成空账户，量子攻击者哪天拿到旧私钥也拿不到东西。只加一个 7702 委托，账户还在用旧私钥授权，迁移没有完成。leanSPHINCS 是一种无状态的哈希签名方案，属于 SPHINCS 家族，在以太坊基金会的 EthLib 仓库里用 Lean 写，同时做形式化验证。Vitalik 说这个 frame 严格讲不是必需的，因为 SPHINCS 可以在 EVM 里实现，已经有实现，全面的形式化验证也在进行中。加它的理由是前向兼容 EIP-8288。今天开的账户，等 8288 上线之后会自动变得高效很多。
+
+Vitalik 说大部分工作在钱包侧。正在做的是一套标准化、经过全面形式化验证的 leanSPHINCS 智能合约账户，目标有三个，在 H* 出来之前就能靠 EVM 实现跑起来，为 mempool 和 FOCIL 设计好，内置大家想要的常见账户抽象功能。他说这件事已经在进行。对大多数用户来说，动作是等 leanSPHINCS 钱包出来，然后切过去。有多签的，把签名者换成它。这套钱包目前没有发布，是正在做的东西，还不是能下载的产品。那等钱包出来之前要不要先动？Justin Drake 在同一天的帖子里给了分层的建议。链上资产低于 1,000 万美元的用户目前不需要行动，也别被借机行骗的人带节奏。托管机构、运营方这类大户，他建议在 8 到 12 周内把冷钱包迁到新地址，每次花费都换新地址，别让 ECDSA 公钥暴露在外。一个地址只要发过交易，公钥就已经上链公开了，攻击针对的正是公钥。Hegotá 是 Glamsterdam 之后的升级，ethereum.org 的路线图页面上状态是「规划中」，写的预计主网时间是 2027 年 Q2，日期未确认。12 月 3 日的 ACD 会议上，六个执行层客户端团队都倾向把 FOCIL 移出 Hegotá，开发者计划 12 月 17 日敲定分叉范围，第二个后量子开发网也计划在下周启动。其他还悬着的地方，8141、8298、8288、8504 全都还是 Draft。leanSPHINCS 的参数是暂定的。Hegotá 的范围和时间都没有定死。</p><a href="https://x.com/ETHPanda_Org/status/2130201378631082410">内容来源</a><p><a href="https://chainfeeds.substack.com"><img width="100%" src="https://images.chainfeeds.xyz/image/6433ea2e3c11f.png" alt="https://chainfeeds.substack.com"/></a></p>]]></summary>
+        <author>
+            <name>ChainFeeds精选</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[摩根大通：失業率升破 4.5% 前，聯準會將「先升息壓住通膨」]]></title>
+        <id>https://www.blocktempo.com/?p=569984</id>
+        <link href="https://www.blocktempo.com/jpmorgan-fed-inflation-priority-unemployment-threshold-feroli-unanimous-rate-hike/"/>
+        <updated>2026-12-08T08:24:32.000Z</updated>
+        <summary type="html"><![CDATA[美國 11 月非農就業減少 6,000 人，摩根大通美國市場情報團隊仍認為聯準會現階段把通膨擺在第一位。除非失 […]
+摩根大通：失業率升破 4.5% 前，聯準會將「先升息壓住通膨」〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
+        <author>
+            <name>Mickey帽鼠</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[比特币活跃资金浮亏达 45%，AVIV 指标再现历史熊市底部信号]]></title>
+        <id>https://www.chainfeeds.xyz/feed/detail/80536627-024c-487a-819c-80e20838a006</id>
+        <link href="https://www.chainfeeds.xyz/feed/detail/80536627-024c-487a-819c-80e20838a006"/>
+        <updated>2026-12-08T08:15:21.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Chainfeeds 导读：</strong></p><p>比特币 AVIV 逼近 0.55 下沿，活跃资金较平均成本折价 45%。</p>
+<p><strong>文章来源：</strong></p><p><a href="https://www.techflowpost.com/article/36022/techflow-45-aviv">https://www.techflowpost.com/article/36022/techflow-45-aviv</a></p>
+<p><strong>文章作者：</strong></p><p>深潮 TechFlow</p><hr><h3>观点：</h3><p style="white-space: pre-wrap"><strong>深潮 TechFlow：</strong>2026 年 12 月 8 日，链上分析师 Murphy 指出，继 MVRV 实现 “三线合一” 的多周期均线收敛后，Glassnode AVIV 实时指标已运行至大周期极限偏差带下沿 0.55 附近。根据《币时经济学》（Cointime Economics）的估值模型定义，AVIV 等于活跃市值（Active Market Cap）除以投资者市值（Investor Cap），其分母对应的价格锚点即为真实市场平均价格（True Market Mean Price）。按照 0.55 的比率进行数学折算，当前比特币二级市场现货价格仅为活跃投资者群体综合持仓成本的 55%，即整体活跃资金平均承受着 45% 的账面浮亏。从链上宏观结构观察，近期市场经历连续抛压，高成本筹码正在经历深度换手。传统链上估值指标 MVRV 在计算已实现市值（Realized Cap）时对所有未花费交易输出（UTXO）一视同仁，但比特币网络中存在大量早期遗失私钥、数年未动的冷钱包存储以及矿工原始区块奖励。这部分非活跃供应长期沉淀在链上，拉低了全网平均成本基准，导致传统 MVRV 在衡量二级市场交易者盈亏时出现失真。
+
+为修正这一偏差，Glassnode 与 ARK Invest 在 2023 年联合发布的《币时经济学》白皮书中引入 “币块”（Coinblocks）概念，将持币时间维度与流通数量相乘，构建出活跃度与休眠度权重体系。通过剔除休眠筹码并扣除矿工原始发行收入的干扰，Cointime MVRV 与 AVIV 对比模型将 1.0 精准锚定为二级市场长期平均成本均衡线，其中高于 2.5 对应周期过热区间，低于 0.55 则落入历史超卖区间。在 ARK Invest 与 Glassnode 设定的量化评估标准中，0.55 被明确划定为历史超卖参考阈值。将当前读数置于比特币过往十余年的价格历史中对照，AVIV 接近或短暂跌破 0.55 的记录屈指可数，每次出现均集中在一轮大型熊市的尾声阶段，或者是行业遭遇信用危机与流动性枯竭、引发最后一轮集中出清的时刻。
+
+从量化统计与市场行为双重视角审视，0.55 的读数传递出两层客观信号：在资金行为层面，当前活跃在二级市场的存量资金正承受着与历史熊市后期同等级别的账面浮亏压力，高杠杆与脆弱筹码的出清已进入深水区；在估值定价层面，相较于活跃资金的真实入场成本，比特币现货已呈现出 45% 的深度折价特征。需要明确的是，链上估值模型用于刻画市场所处的周期水位与盈亏分布，而非精确的日内择时工具。回顾过往数次 AVIV 触及 0.55 下沿的周期表现，估值底部的最终确立往往伴随着数周乃至数月的低位盘整，市场需要通过时间换空间逐步消化上方套牢盘，指标触及下沿并不等同于现货价格立刻开启单边反转。</p><a href="https://www.techflowpost.com/article/36022/techflow-45-aviv">内容来源</a><p><a href="https://chainfeeds.substack.com"><img width="100%" src="https://images.chainfeeds.xyz/image/6433ea2e3c11f.png" alt="https://chainfeeds.substack.com"/></a></p>]]></summary>
+        <author>
+            <name>ChainFeeds精选</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[美股延長交易首日冷清：三分之一標普 500 成分股整晚沒買賣]]></title>
+        <id>https://www.blocktempo.com/?p=569976</id>
+        <link href="https://www.blocktempo.com/us-overnight-trading-first-night-thin-liquidity-nvidia-spread-widens/"/>
+        <updated>2026-12-08T07:53:06.000Z</updated>
+        <summary type="html"><![CDATA[美股夜盤延長第一晚，近三分之一標普 500 成分股整晚沒有成交，最熱門的輝達成交量也只有平常一天的 3.8%， […]
+美股延長交易首日冷清：三分之一標普 500 成分股整晚沒買賣〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
+        <author>
+            <name>Joe</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tempo 揪 Stripe、Coinbase 組後量子聯盟，2027 Q1 換鎖]]></title>
+        <id>https://www.blocktempo.com/?p=569933</id>
+        <link href="https://www.blocktempo.com/tempo-post-quantum-readiness-group-28-firms-migration-q1-2027/"/>
+        <updated>2026-12-08T07:08:08.000Z</updated>
+        <summary type="html"><![CDATA[Stripe 與 Paradigm 孵化的支付公鏈 Tempo 成立「後量子就緒小組」，28 家創始成員涵蓋交 […]
+Tempo 揪 Stripe、Coinbase 組後量子聯盟，2027 Q1 換鎖〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
+        <author>
+            <name>冷麵</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[比特幣17年5次共識危機：社群如何一次次吵出活路]]></title>
+        <id>https://www.blocktempo.com/?p=569957</id>
+        <link href="https://www.blocktempo.com/bitcoin-consensus-crisis-seventeen-years-five-forks-survival/"/>
+        <updated>2026-12-08T07:08:05.000Z</updated>
+        <summary type="html"><![CDATA[從1844億枚假幣到紐約協議破局，比特幣每逢生死關頭總靠吵鬧又笨拙的協調長回裂痕，如今抗量子之爭也不例外。 （ […]
+比特幣17年5次共識危機：社群如何一次次吵出活路〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
+        <author>
+            <name>Block Beats</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[量子恐慌下逆勢狂飆的 5 種山寨幣：兩個靠抗量子路線圖，一個靠 AI 代理]]></title>
+        <id>https://www.blocktempo.com/?p=569946</id>
+        <link href="https://www.blocktempo.com/quantum-panic-crypto-altcoins-rain-kaspa-stacks-resilience-coingecko-analysis/"/>
+        <updated>2026-12-08T07:08:01.000Z</updated>
+        <summary type="html"><![CDATA[量子運算恐慌席捲加密貨幣市場之際，仍有少數山寨幣逆勢繳出兩位數漲幅。CoinGecko 統整一週資料，點名五個 […]
+量子恐慌下逆勢狂飆的 5 種山寨幣：兩個靠抗量子路線圖，一個靠 AI 代理〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
+        <author>
+            <name>flip</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[誰能動中本聰的幣？吳忌寒那通電話與比特幣分叉往事]]></title>
+        <id>https://www.blocktempo.com/?p=569954</id>
+        <link href="https://www.blocktempo.com/bitcoin-fork-history-wu-jihan-changxia-hong-kong-consensus/"/>
+        <updated>2026-12-08T07:07:47.000Z</updated>
+        <summary type="html"><![CDATA[從香港共識到紐約共識接連流產，2MB 硬分叉終究沒能落實，BCH 於 2017 年 8 月誕生，比特幣的治理裂 […]
+誰能動中本聰的幣？吳忌寒那通電話與比特幣分叉往事〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
+        <author>
+            <name>Block Beats</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fed's December rate hike is priced in. Projections for 2027 are the real test]]></title>
+        <id>673ceb53-db24-4a2b-b878-d3a2d783017d</id>
+        <link href="https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test"/>
+        <updated>2026-12-08T05:29:43.000Z</updated>
+        <summary type="html"><![CDATA[With a December rate increase fully priced into futures markets, digital-asset desks and Wall Street are turning their focus to Chair Kevin Warsh’s press conference and the Summary of Economic Projections for signals on how far monetary tightening will go.]]></summary>
+        <author>
+            <name>Omkar Godbole</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans]]></title>
+        <id>36704465-f9a1-445a-b7b7-ff8dd1c1cc83</id>
+        <link href="https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans"/>
+        <updated>2026-12-08T05:21:11.000Z</updated>
+        <summary type="html"><![CDATA[A bitcoin crash to about $40,800 forced publicly traded companies to sell holdings to repay loans, adding supply pressure to an already weak market.]]></summary>
+        <author>
+            <name>Shaurya Malwa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains]]></title>
+        <id>f1d743cb-74f6-4430-9954-3771f6db8dca</id>
+        <link href="https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains"/>
+        <updated>2026-12-08T04:02:52.000Z</updated>
+        <summary type="html"><![CDATA[Ethereum researchers say the math protecting Tornado Cash may no longer be secure, even against ordinary computers. Users withdrew about $48 million after the warning, but roughly $422 million remained in the privacy tool.]]></summary>
+        <author>
+            <name>Shaurya Malwa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[比特幣抗量子升級方案出爐！開發者先吵：現行曲線該不該留]]></title>
+        <id>https://www.blocktempo.com/?p=569869</id>
+        <link href="https://www.blocktempo.com/bitcoin-developers-question-shrincs-p521-design-dropping-secp256k1-delving-debate/"/>
+        <updated>2026-12-08T03:41:34.000Z</updated>
+        <summary type="html"><![CDATA[比特幣開發者對新公布的密碼學升級設計並非一面倒叫好。最大爭議在新地址整個拿掉現行的 secp256k1 曲線， […]
+比特幣抗量子升級方案出爐！開發者先吵：現行曲線該不該留〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
+        <author>
+            <name>Joe</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI 模型 10 月發現橢圓曲線密碼弱點，OpenAI 11 月複現、NSA 急推遷移]]></title>
+        <id>https://www.blocktempo.com/?p=569864</id>
+        <link href="https://www.blocktempo.com/anthropic-openai-ai-elliptic-curve-weakness-nsa-post-quantum/"/>
+        <updated>2026-12-08T03:29:40.000Z</updated>
+        <summary type="html"><![CDATA[《紐約時報》揭露，AI 模型今年 10 月首度找出橢圓曲線密碼學（ECC）弱點，OpenAI 於 11 月複現 […]
+AI 模型 10 月發現橢圓曲線密碼弱點，OpenAI 11 月複現、NSA 急推遷移〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
+        <author>
+            <name>flip</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[IOSG 周报｜别动中本聪的比特币：AI 可以挑战密码学，但不应改变比特币的价值观]]></title>
+        <id>https://www.chainfeeds.xyz/feed/detail/df866fea-6550-4831-9a02-cff91ee2fa09</id>
+        <link href="https://www.chainfeeds.xyz/feed/detail/df866fea-6550-4831-9a02-cff91ee2fa09"/>
+        <updated>2026-12-08T01:49:28.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Chainfeeds 导读：</strong></p><p>比特币社区很可能就一条迁移路径达成共识：首先引入一种避免公钥在链上暴露的新型交易输出类型，再在此基础上引入后量子签名方案。</p>
+<p><strong>文章来源：</strong></p><p><a href="https://mp.weixin.qq.com/s/3H7ljri-gRVj1XwdI7ackg">https://mp.weixin.qq.com/s/3H7ljri-gRVj1XwdI7ackg</a></p>
+<p><strong>文章作者：</strong></p><p>IOSG Ventures</p><hr><h3>观点：</h3><p style="white-space: pre-wrap"><strong>IOSG Ventures：</strong>如今，向后量子密码学（Post-Quantum Cryptography，PQC）迁移的紧迫性似乎比以往任何时候都更强。这并非因为量子计算机即将问世，而是因为人们开始怀疑传统密码学本身可能存在漏洞。目前最好的替代方案便是转向后量子密码学。毕竟，既然已经要对整个系统进行升级，何不顺势解决量子计算带来的潜在威胁？导火索始于 12 月 2 日，白宫网络安全办公室、国家安全局（NSA）以及网络安全和基础设施安全局（CISA）联合发出警告，指出近期人工智能领域的研究成果可能对现行密码体系产生影响。这些机构并未明确指出受影响的加密算法，并评估认为，相关研究发现尚未构成迫在眉睫的大规模安全威胁。然而，推动数字系统和政府机构向更稳健的密码学解决方案迁移已刻不容缓，以防止潜在的安全隐患演变为可被实际利用的漏洞。因此，我们的基准判断是，比特币社区很可能就一条迁移路径达成共识：首先引入一种避免公钥在链上暴露的新型交易输出类型，再在此基础上引入后量子签名方案。尽管我们并不认为比特币会率先采取行动，但它很可能在足够的安全时间窗口内完成这一升级。不过，这一迁移路径在原则上仍将遵循个人主义理念，即由每位比特币持有者自主决定是否进行迁移。
+
+真正的争议出现在休眠比特币（Dormant Coins）被纳入讨论之后。这些比特币可能已经永久退出流通，其中也包括中本聪持有的比特币。上述提案是否应该配合更激进的措施，例如永久冻结那些未在规定期限内主动迁移的比特币？这意味着通过集体决策改变个人财产权，与比特币的核心理念背道而驰。但如果不这样做，这些休眠比特币将成为未来攻击者眼中的巨大蜜罐（Honeypot）。正如 Kyle Samani 所言，归根结底，这是在选择哪一种盗窃方式更能被社会接受 —— 暴力破解，还是通过社会共识实施的没收。
+
+我们认为，BIP 360 加上后续自愿迁移至后量子签名方案，是阻力最小的路径，也很可能是比特币社区最终达成共识并止步于此的地方。推进 BIP 361 则意味着迈出更大的一步，但这一步未必方向正确。因为它背离了比特币的个人主义理念，同时引出了太多没有明确是非答案的开放性问题。更重要的是，它将开创一个先例，而这一先例可能在未来的其他争议中被再次援引，例如如何解决比特币的长期安全预算问题。BIP 361 引发分叉的可能性也极高。甚至可以认为，分叉所带来的总体成本，可能高于承认休眠比特币重新进入流通、使实际流通供应量重新向 2100 万枚上限靠拢所带来的成本。尤其考虑到，后者可能并非一次性事件，而更像是在比特币原有机制之上叠加了一层次级工作量证明（Proof of Work）机制。</p><a href="https://mp.weixin.qq.com/s/3H7ljri-gRVj1XwdI7ackg">内容来源</a><p><a href="https://chainfeeds.substack.com"><img width="100%" src="https://images.chainfeeds.xyz/image/6433ea2e3c11f.png" alt="https://chainfeeds.substack.com"/></a></p>]]></summary>
+        <author>
+            <name>ChainFeeds精选</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin developers propose new security upgrade as cryptography fears rock markets]]></title>
+        <id>29f030b9-9498-4b18-9c23-31e9f89d9025</id>
+        <link href="https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets"/>
+        <updated>2026-12-08T01:27:08.000Z</updated>
+        <summary type="html"><![CDATA[The group took no position on the controversial subject of whether vulnerable coins — such as those thought to belong to Satoshi — should be frozen or burned.]]></summary>
+        <author>
+            <name>Stephen Alpher</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote]]></title>
+        <id>b77763e6-ea25-444a-abb5-3f34e6d24971</id>
+        <link href="https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each"/>
+        <updated>2026-12-07T23:21:40.000Z</updated>
+        <summary type="html"><![CDATA[A mass confirmation of 103 nominees will include two names each for the agencies that are taking a lead in regulating crypto, tokenization and prediction markets.]]></summary>
+        <author>
+            <name>Jesse Hamilton</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings]]></title>
+        <id>68061b7c-993d-479b-bf29-2c164f4c92a8</id>
+        <link href="https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings"/>
+        <updated>2026-12-07T19:09:10.000Z</updated>
+        <summary type="html"><![CDATA[The CFTC's new and future regulations negate the need for the Supreme Court to rule on whether prediction markets violate state gambling rules, Kalshi said.]]></summary>
+        <author>
+            <name>Nikhilesh De</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt]]></title>
+        <id>7021c8b6-74c8-4ec0-806a-abedcca82ef9</id>
+        <link href="https://www.coindesk.com/business/2026/11/24/crypto-m-and-a-in-2027-will-be-a-race-for-scale-as-wall-street-joins-the-hunt"/>
+        <updated>2026-12-07T18:54:56.000Z</updated>
+        <summary type="html"><![CDATA[Crypto and traditional finance firms are eyeing deals in payments, custody and tokenization as tougher scrutiny of earnings pushes smaller firms to seek partners.]]></summary>
+        <author>
+            <name>Will Canny</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Quantum-safe bitcoin payments now cost about $1, down from as much as $200]]></title>
+        <id>bf2bf8bc-fe80-45c2-9ec8-2d2a59f929ce</id>
+        <link href="https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200"/>
+        <updated>2026-12-07T18:23:11.000Z</updated>
+        <summary type="html"><![CDATA[Cryptographers at Espresso Systems spent bitcoin on the live network from locks only a hash-based signature can open, and one version moves like any ordinary payment.]]></summary>
+        <author>
+            <name>Shaurya Malwa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NYSE owner ICE turns to Circle’s USDC for futures collateral as Wall Street embraces longer hours]]></title>
+        <id>71cbd236-ef49-4d6e-8fb1-d5aa0812666d</id>
+        <link href="https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours"/>
+        <updated>2026-12-07T17:02:30.000Z</updated>
+        <summary type="html"><![CDATA[The rule change comes as U.S. stock exchanges extend trading hours and demand grows for more flexible access to markets.]]></summary>
+        <author>
+            <name>Helene Braun</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records]]></title>
+        <id>2bf59334-a9d6-4055-a0e0-7728d14fa933</id>
+        <link href="https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records"/>
+        <updated>2026-12-07T16:47:27.000Z</updated>
+        <summary type="html"><![CDATA[Futures liquidations hit $5.6 billion on both Saturday and Sunday as the supply held at a loss climbed to a record 12.5 million BTC.]]></summary>
+        <author>
+            <name>James Van Straten</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[From Wall Street's trading floors to collateral: 3 tokenization trends for 2027]]></title>
+        <id>5d192111-4cac-4af9-a911-b9f45a93b420</id>
+        <link href="https://www.coindesk.com/business/2026/12/07/from-wall-street-s-trading-floors-to-collateral-3-tokenization-trends-for-2027"/>
+        <updated>2026-12-07T16:37:24.000Z</updated>
+        <summary type="html"><![CDATA[After a breakthrough year for tokenization, Wall Street faces the task of building liquid markets and bringing new investors onchain.]]></summary>
+        <author>
+            <name>Krisztian Sandor</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal]]></title>
+        <id>77af628c-0429-4b0a-8a3f-78fb7b0cd6b6</id>
+        <link href="https://www.coindesk.com/business/2026/12/07/chainalysis-acquires-ai-agent-crypto-payments-startup-gen-labs-in-usd100-million-deal"/>
+        <updated>2026-12-07T16:32:51.000Z</updated>
+        <summary type="html"><![CDATA[The acquisition expands the blockchain analytics firm's reach into payments made by AI agents without human intervention.]]></summary>
+        <author>
+            <name>Francisco Rodrigues</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin’s extreme moves probably aren't going away. Here's why it matters]]></title>
+        <id>9405f9f7-7f86-40a6-adfa-eed1ebf43461</id>
+        <link href="https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters"/>
+        <updated>2026-12-07T16:04:35.000Z</updated>
+        <summary type="html"><![CDATA[Sudden shocks remain as prevalent as in 2016, exposing trading desks that rely on lower overall volatility to size up bets and set risk limits.]]></summary>
+        <author>
+            <name>Omkar Godbole</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DTCC's tokenized stocks are getting shareholder voting, with Broadridge's help]]></title>
+        <id>233a32e0-e8e9-4fd9-b367-02af494f4283</id>
+        <link href="https://www.coindesk.com/business/2026/12/07/dtcc-s-tokenized-stocks-are-getting-shareholder-voting-with-broadridge-s-help"/>
+        <updated>2026-12-07T16:00:01.000Z</updated>
+        <summary type="html"><![CDATA[The firms plan to bring proxy voting onchain in 2027, pending regulatory approval, connecting blockchain-based shares with the rights investors already have.]]></summary>
+        <author>
+            <name>Krisztian Sandor</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Coinbase to move European cash accounts to Luxembourg, uniting fiat and crypto arms]]></title>
+        <id>0f0d4a51-1400-422d-a6be-c8cf7dd36ac6</id>
+        <link href="https://www.coindesk.com/business/2026/12/07/coinbase-to-move-european-cash-accounts-to-luxembourg-uniting-fiat-and-crypto-arms"/>
+        <updated>2026-12-07T12:43:01.000Z</updated>
+        <summary type="html"><![CDATA[The shift follows a 3.25 million euro fine by Irish regulators over customer fund safeguarding failures in 2024.]]></summary>
+        <author>
+            <name>Francisco Rodrigues</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level]]></title>
+        <id>c088cb45-a1c8-4c1b-b8a1-f03b6d362e6e</id>
+        <link href="https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level"/>
+        <updated>2026-12-07T12:27:04.000Z</updated>
+        <summary type="html"><![CDATA[Your day-ahead look for Dec. 7, 2026]]></summary>
+        <author>
+            <name>Omkar Godbole</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tesla ends SpaceX merger talks after failing to agree on valuation; Hyperliquid TSLA perp drops 9%]]></title>
+        <id>2d3e83cb-7c10-4d48-86c7-779c243dfe27</id>
+        <link href="https://www.coindesk.com/markets/2026/12/07/tesla-ends-spacex-merger-talks-after-failing-to-agree-on-valuation-hyperliquid-tsla-perp-drops-9"/>
+        <updated>2026-12-07T12:00:36.000Z</updated>
+        <summary type="html"><![CDATA[Hyperliquid's TSLA perpetual fell about 9% while its SpaceX-linked contract rose after Tesla disclosed in an SEC filing that merger talks had collapsed over valuation.]]></summary>
+        <author>
+            <name>Oliver Knight</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Live updates: Bitcoin buoyed by hopes for quantum-resistant plan]]></title>
+        <id>066003ae-4ad9-47f9-b176-35854c89daa3</id>
+        <link href="https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip"/>
+        <updated>2026-12-07T11:49:40.000Z</updated>
+        <summary type="html"><![CDATA[Markets are bracing for a Fed rate hike on Wednesday, with the Nasdaq down more than 1%.]]></summary>
+        <author>
+            <name>James Van Straten</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin bounces after hitting two-year low as AI firms play down encryption threat]]></title>
+        <id>2dd139e8-e1e5-46e3-ae2b-83b06b0ac213</id>
+        <link href="https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"/>
+        <updated>2026-12-07T11:41:50.000Z</updated>
+        <summary type="html"><![CDATA[Bitcoin (BTC) has gained 3.2% since midnight UTC, rebounding from a weekend low near $40,800 as concerns over the security of its cryptographic signatures ease.]]></summary>
+        <author>
+            <name>Oliver Knight</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears]]></title>
+        <id>99eea4df-5f93-4f8c-ab10-cd017585cfa5</id>
+        <link href="https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears"/>
+        <updated>2026-12-07T10:09:20.000Z</updated>
+        <summary type="html"><![CDATA[The Bank of England (BoE) and the Financial Conduct Authority (FCA) are preparing for wider adoption of blockchain technology in U.K. wholesale financial markets.]]></summary>
+        <author>
+            <name>Francisco Rodrigues</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead]]></title>
+        <id>0bceb0ba-ad83-4c50-b1a1-9cf618828d33</id>
+        <link href="https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead"/>
+        <updated>2026-12-07T09:53:15.000Z</updated>
+        <summary type="html"><![CDATA[Your look at what's coming in the week starting Dec. 7.]]></summary>
+        <author>
+            <name>Francisco Rodrigues</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【英文长推】这一次，Strategy 还能熬过比特币熊市吗？]]></title>
+        <id>https://www.chainfeeds.xyz/feed/detail/291642a2-efe0-48db-9c26-199a11734001</id>
+        <link href="https://www.chainfeeds.xyz/feed/detail/291642a2-efe0-48db-9c26-199a11734001"/>
+        <updated>2026-12-07T07:44:30.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Chainfeeds 导读：</strong></p><p>这一次，相比 Strategy 能否生存下来，更重要的是它将以怎样的代价生存下来。</p>
+<p><strong>文章来源：</strong></p><p><a href="https://x.com/FourPillarsFP/status/2129798199984767310">https://x.com/FourPillarsFP/status/2129798199984767310</a></p>
+<p><strong>文章作者：</strong></p><p>Four Pillars</p><hr><h3>观点：</h3><p style="white-space: pre-wrap"><strong>Four Pillars：</strong>2022 年，比特币价格较峰值下跌约 77%，导致 Strategy 持有的比特币价值一度低于其未偿债务本金。尽管如此，Strategy 仍然度过了危机，并在随后的牛市中大幅跑赢比特币。那么，这一次 Strategy 是否也可以简单地等待比特币价格回升？与 2022 年相比，Strategy 的比特币持仓规模增长了约 6.4 倍，但如果将当年的实际利息支出与目前的年度利息及股息支付义务进行比较，其融资成本已增长约 32 倍。2022 年，Strategy 约 70% 的未偿债务由 17 亿美元可转换债券构成，每年仅需支付 488 万美元票息。即使计入其他债务的利息支出，软件业务产生的现金流也能够在一定程度上覆盖融资成本。如今，Strategy 资本结构最大的变化是引入了优先股，其中 STRC 尤为重要。STRC 是没有到期日的累积型永续优先股，不仅无需在指定日期偿还本金，还可以通过董事会不宣派股息来推迟支付。然而，目前 STRC 的发行规模约为 73.15 亿美元，按照 12% 的股息率计算，每年需要支付约 8.78 亿美元股息，占 Strategy 年度利息及股息支付义务的约 64%，相当于其 2022 年全部实际利息支出的约 20 倍。推迟支付 STRC 股息虽然能够保留现金，但未支付的股息将以复利方式累积，使优先于 MSTR 普通股的权益要求不断扩大。STRC 或许能够帮助 Strategy 度过熊市，但也可能让 MSTR 投资者为公司的生存付出更高代价。
+
+2023 年至 2024 年期间，在比特币上涨的月份，MSTR 的平均收益率是比特币的 2.01 倍；在比特币下跌的月份，这一倍数为 1.58 倍。2025 年以来，这两个数字分别变为 1.39 倍和 1.61 倍。换言之，MSTR 在比特币上涨期间的收益放大效应正在减弱，而下跌期间的损失放大效应基本保持不变。从资本结构来看，在上涨行情中，持续通过 ATM 增发普通股限制了 MSTR 的上涨空间，高额融资成本也抵消了部分潜在收益；而在下跌行情中，优先股和债务等固定的优先偿付要求仍会放大普通股股东的损失。2026 年，Strategy 的比特币持仓增长了 26.8%，但假设完全摊薄后的流通股数量增长了 33.2%，导致每股比特币持有量（BPS）下降 4.8%，而这一指标在 2024 年和 2025 年分别增长了 74.3% 和 22.8%。仅在 2026 年第三季度，通过发行 MSTR 筹集并实际使用的资金中，约 89% 被用于购买比特币以外的财务安排，包括建立美元储备、回购优先股和支付股息。过去，Strategy 能够通过积累更多比特币抵消股权稀释的影响，而如今，股东必须接受股权稀释，仅仅是为了维持现有资本结构。此外，美国现货比特币 ETF 的出现也改变了市场环境。投资者现在可以直接获得比特币价格敞口，而无需承担 Strategy 复杂的资本结构、优先股股息支付义务以及普通股稀释风险。如果 MSTR 的上涨放大效应继续减弱，每股比特币持有量持续下降，投资者为什么还要选择 MSTR，而不是现货比特币 ETF？
+
+Strategy 在第三季度财报中宣布，其美元计价资产足以覆盖约 3.4 年的优先股股息及利息支出，但这一计算并未纳入可转换债券的本金偿还义务。2027 年 9 月，约 10.1 亿美元可转换债券的持有人将获得行使回售权的资格，2028 年还有约 49 亿美元债券面临同样的情况。如果 MSTR 股价长期无法恢复，债券持有人很可能更倾向于要求现金偿还，而不是将债券转换为 MSTR 股票。这意味着，如果市场价格持续在当前水平震荡至 2028 年，除了支付股息和利息之外，Strategy 还可能需要筹集高达 59.1 亿美元的现金。假设 Strategy 无法获得额外融资、不出售比特币、没有经营现金流，也无法对可转换债券进行再融资，且所有债券持有人均在最早允许的日期行使回售权，那么在维持每年约 14 亿美元股息及利息支出的情况下，Strategy 将于 2028 年 3 月左右耗尽现金，并需要在 2028 年 11 月底前额外获得约 41.9 亿美元流动性。如果推迟支付 STRC 股息，年度融资相关现金支出将降至约 5.22 亿美元，现金储备可维持至 2028 年 6 月，额外流动性需求则降至约 24.4 亿美元。尽管 STRC 占 Strategy 年度融资相关现金支出的约 63%，暂停支付其股息却只能为公司额外争取约三个月时间。此外，推迟支付股息虽然能在两年内保留约 17.6 亿美元现金，但按照当前股息率计算，累计未支付股息将达到约 19.8 亿美元。2022 年，Strategy 主要面临的是比特币价格风险；如今，除了比特币价格，它还必须面对时间成本以及资本市</p><a href="https://x.com/FourPillarsFP/status/2129798199984767310">内容来源</a><p><a href="https://chainfeeds.substack.com"><img width="100%" src="https://images.chainfeeds.xyz/image/6433ea2e3c11f.png" alt="https://chainfeeds.substack.com"/></a></p>]]></summary>
+        <author>
+            <name>ChainFeeds精选</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[对话 Elon Musk：我不是在替比特币站台，但你们真没必要为这事恐慌]]></title>
+        <id>https://www.chainfeeds.xyz/feed/detail/cc059fad-8d87-446e-a9d2-3d3552adba98</id>
+        <link href="https://www.chainfeeds.xyz/feed/detail/cc059fad-8d87-446e-a9d2-3d3552adba98"/>
+        <updated>2026-12-07T07:26:08.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Chainfeeds 导读：</strong></p><p>Elon Musk 称比特币有充足时间升级加密位数无需恐慌，并预测 AI 与机器人将重塑货币与生产力。</p>
+<p><strong>文章来源：</strong></p><p><a href="https://www.techflowpost.com/article/35975/watch-v-jtqp8aufo64">https://www.techflowpost.com/article/35975/watch-v-jtqp8aufo64</a></p>
+<p><strong>文章作者：</strong></p><p>深潮 TechFlow</p><hr><h3>观点：</h3><p style="white-space: pre-wrap"><strong>Elon Musk：</strong>现在 AI 已经快把「还解不出来的数学难题」用光了，目前 AI 解不出来的数学题集合，已经远远小于它能解出来的集合。一旦真正意义上的超级智能能够解决黎曼猜想这类人类根本解不出来的难题，从逻辑上来说超级智能就已经诞生了，因为这是超越人类极限的能力。密码学真正要权衡的从来不是能不能防住，而是开销问题：你愿意在传输数据时增加多少数据包开销？需要额外占用多少带宽、消耗多少算力去加密和解密？过去很多加密标准之所以不把位数设得太高，只是为了省带宽和省算力。但真到需要的时候，把位数提高并不难。我不是在替比特币站台，但大家真的没必要恐慌，比特币会没事的。
+
+媒体报道说我有多少多少资产，那不是我银行里有一万亿现金，而是我创办了 SpaceX、Tesla、Neuralink 和 Boring Company，而且一直没有大量抛售股票。这些公司造出了电动汽车、火箭和 Starlink 卫星互联网，为千百万人提供有用的服务，它们越有价值，我的持股账面价值就越高。至于财富税的算术题根本算不通，把资本配置从私营部门强行挪到公共部门，只会让整体经济变得糟糕得多，越接近平均主义和计划经济，生活质量就越差。过去那些体制不只有排队领面包的队伍，连鞋子都买不到合脚的，只能排长队领一双丑陋且不合码的鞋。
+
+我不想立 Flag，但我认为 SpaceX 很可能会在 5 到 6 年内让 Starship 登陆火星。最初几趟不会载人，要先确保着陆系统万无一失；而在月球这边，我希望 2028 年能实现无人着陆，并争取在 2028 年底实现载人登月。如果把眼光放到 5 至 10 年，我预测我们将迎来「全民超高收入（Universal Epic Income）」，到时候不仅物质极大丰富，任何人想去月球或火星都能去。至于大家常说的「历史意义的资本主义终结了」，其实自由市场的本质很简单，就是以人们负担得起的价格提供他们需要的商品和服务，这在超级智能时代依然成立。只不过从长远来看，衡量经济与价值的货币不再是美元，而是能源与质量，就像爱因斯坦质能方程那样，用瓦特和吨位来计价。</p><a href="https://www.techflowpost.com/article/35975/watch-v-jtqp8aufo64">内容来源</a><p><a href="https://chainfeeds.substack.com"><img width="100%" src="https://images.chainfeeds.xyz/image/6433ea2e3c11f.png" alt="https://chainfeeds.substack.com"/></a></p>]]></summary>
+        <author>
+            <name>ChainFeeds精选</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【英文长推】Michael Saylor：从可选升级到强制迁移，比特币如何应对未来量子威胁？]]></title>
+        <id>https://www.chainfeeds.xyz/feed/detail/78c52289-2fd1-4ca4-9c3c-362383a24c00</id>
+        <link href="https://www.chainfeeds.xyz/feed/detail/78c52289-2fd1-4ca4-9c3c-362383a24c00"/>
+        <updated>2026-12-07T07:24:01.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Chainfeeds 导读：</strong></p><p>量子迁移是一项需要多年完成的工程，而不是几个月就能结束的任务，甚至可能持续数十年。</p>
+<p><strong>文章来源：</strong></p><p><a href="https://x.com/saylor/status/2129651315781316977">https://x.com/saylor/status/2129651315781316977</a></p>
+<p><strong>文章作者：</strong></p><p>Michael Saylor</p><hr><h3>观点：</h3><p style="white-space: pre-wrap"><strong>Michael Saylor：</strong>比特币目前仍然是安全的。目前没有公开证据表明，人工智能或量子计算能够攻破用于授权比特币交易的密码学机制。本周发生变化的并不是比特币签名的安全性，而是社区逐渐形成了一项共识：持币者应当在真正需要之前，提前获得一种后量子安全的选择。这一转变标志着「量子迁移」阶段的开始。在近 18 年的前量子时代，比特币一直依靠现有密码学保护网络，并没有大规模推动替代方案。如今，现有密码体系仍然安全，社区则开始开发新的选择。只有当现实中的威胁使更强的授权机制成为必要时，后量子时代才会真正到来。量子迁移是一项需要多年完成的工程，而不是几个月就能结束的任务，甚至可能持续数十年。即使新的安全方案已经推出，比特币未来也未必一定需要强制所有用户采用。
+
+目前，围绕后量子安全方案已经形成共识，但这种共识仅限于目标层面，还没有延伸到具体设计。12 月 2 日，美国政府呼吁加快相关准备工作，但并未认定现有密码体系已经面临直接且广泛的威胁。12 月 5 日，OpenAI 和 Anthropic 表示，两家公司独立发现了部分互联网密码学中的数学弱点，并正在加快自身的密码迁移计划。在比特币领域，9 名贡献者已将后量子签名列为最高优先事项，并计划在 2027 年 1 月底前提交相关提案草案，但并未设定网络升级的具体日期。不同机构得出了相似结论，即有必要提前做好准备，但这并不意味着它们已经确定了共同的时间表，或者决定采用同一种技术。比特币现有的一些地址类型已经能够在一定程度上减少公钥暴露。例如，部分常见地址会在链上留下公钥的指纹，而不是直接公开公钥。如果公钥此前没有通过其他方式暴露，那么它会一直隐藏到用户广播交易为止。但重复使用地址可能破坏这种保护。普通 Taproot 地址则不同，它从一开始就会公开经过调整的公钥。这些差异会影响公钥暴露的时间，但并不能让传统椭圆曲线签名具备后量子安全性。
+
+进入后量子时代的触发条件，是出现可信且可重复验证的证据，证明比特币现有签名机制已经能够在现实中被伪造。届时，问题将从是否提供更强的密码学方案，转变为如何将其设为交易授权的标准。在此之前，没有必要等到比特币遭到盗窃才采取行动。真正重要的是证据，而不是已经过去多少年。只要旧签名仍然可靠，新的安全方案就可以一直保持自愿采用。一旦比特币签名在现实中被攻破，交易所将收紧对最终结算的接受标准，银行会调整抵押品要求，托管机构会将客户资产迁移至仍然能够保障安全的授权机制，监管机构也会重新评估相关风险。矿工将调整交易处理政策，开发者则需要把经过审查的设计转化为参与者能够采用的软件。不过，这些机构都无法通过命令直接修改比特币规则，整个网络的变化仍然取决于参与者是否采用执行新规则的软件。因此，迅速就采取行动形成共识，并不意味着技术升级能够在一夜之间完成。比特币最终可能需要通过软分叉限制存在漏洞的签名机制；如果相关规则无法兼容旧版本软件，则可能需要硬分叉。具体采用哪种方式取决于技术设计，而是否应该从自愿迁移转向强制升级，则应由实际安全证据决定。【原文为英文】</p><a href="https://x.com/saylor/status/2129651315781316977">内容来源</a><p><a href="https://chainfeeds.substack.com"><img width="100%" src="https://images.chainfeeds.xyz/image/6433ea2e3c11f.png" alt="https://chainfeeds.substack.com"/></a></p>]]></summary>
+        <author>
+            <name>ChainFeeds精选</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[馬斯克：比特幣很安全，但超級智慧將終結人類勞動]]></title>
         <id>https://www.blocktempo.com/?p=569505</id>
@@ -8592,26 +9024,6 @@ V神定調：ETH 是價值儲存不是燒幣，燒不到 10% 也別難過〉這�
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What the election results mean for crypto: State of Crypto]]></title>
-        <id>ae76d5a9-224f-4134-a84e-9cb462b590b3</id>
-        <link href="https://www.coindesk.com/policy/2026/11/08/what-the-election-results-mean-for-crypto-state-of-crypto"/>
-        <updated>2026-11-08T19:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Democrats had an astoundingly good night, smashing all expectations. Is that actually bad news for the industry?]]></summary>
-        <author>
-            <name>Nikhilesh De</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Stablecoin growth has stalled. The payments boom hasn't]]></title>
-        <id>b8a24500-3399-43d3-a788-5dc7ab6a032a</id>
-        <link href="https://www.coindesk.com/business/2026/11/08/stablecoin-growth-has-stalled-the-payments-boom-hasn-t"/>
-        <updated>2026-11-08T19:16:42.000Z</updated>
-        <summary type="html"><![CDATA[Stablecoin supply has barely grown this year, even as payments using the tokens surge. Circle's latest earnings offer another example of the divergence between dollars outstanding and activity on blockchain networks.]]></summary>
-        <author>
-            <name>Omkar Godbole</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[VC 说｜AI 炒作退潮与价值重估、Primitives 拆解美国合规 Perp 的增量市场、IOSG 复盘比特币的中期选举周期……]]></title>
         <id>https://chainfeeds.substack.com/p/vc-ai-primitives-perp-iosg</id>
         <link href="https://chainfeeds.substack.com/p/vc-ai-primitives-perp-iosg"/>
@@ -8619,114 +9031,6 @@ V神定調：ETH 是價值儲存不是燒幣，燒不到 10% 也別難過〉這�
         <summary type="html"><![CDATA[汇集 VC 观点，洞悉加密新叙事]]></summary>
         <author>
             <name>chunzhen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[These Finland homes get free heat from bitcoin miners (as long as BTC stays above $70,000)]]></title>
-        <id>7226ed40-8b46-45e2-a8ad-b6a6c4e27cf4</id>
-        <link href="https://www.coindesk.com/markets/2026/11/08/these-finland-homes-get-free-heat-from-bitcoin-miners-as-long-as-btc-stays-above-usd70-000"/>
-        <updated>2026-11-08T12:55:59.000Z</updated>
-        <summary type="html"><![CDATA[A Finnish startup has 30 bitcoin mining systems working as central heating, and at today’s prices each one earns slightly more than the electricity it burns.]]></summary>
-        <author>
-            <name>Shaurya Malwa</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[輝達六棧板 AI 設備在公路上消失！物流公司成破口，警方束手無策]]></title>
-        <id>https://www.blocktempo.com/?p=556831</id>
-        <link href="https://www.blocktempo.com/nvidia-oakland-fictitious-pickup-truck-stolen-pallets-texas-cargo-theft/"/>
-        <updated>2026-11-08T04:34:03.000Z</updated>
-        <summary type="html"><![CDATA[輝達價值 1,140 萬美元的貨物在運往德州途中被卡車載走後失聯，至今無人被捕。AI 硬體的高價與海外價差，讓 […]
-輝達六棧板 AI 設備在公路上消失！物流公司成破口，警方束手無策〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
-        <author>
-            <name>Joe</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[伊朗解除飛彈射程限制，嗆要攻敵不備！美軍封鎖擴及陸路與裡海]]></title>
-        <id>https://www.blocktempo.com/?p=556800</id>
-        <link href="https://www.blocktempo.com/iran-missile-range-limit-lifted-us-task-force-iron-gate/"/>
-        <updated>2026-11-08T03:45:32.000Z</updated>
-        <summary type="html"><![CDATA[伊朗革命衛隊宣布解除彈道飛彈射程限制，警告美國再誤判將遭更沉重打擊；美軍中央司令部同日下令組建鐵門特遣隊，把封 […]
-伊朗解除飛彈射程限制，嗆要攻敵不備！美軍封鎖擴及陸路與裡海〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
-        <author>
-            <name>flip</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[黃仁勳也難過美人關？FT：美情資認定他與中國女間諜有戀愛關係，輝達不予置評]]></title>
-        <id>https://www.blocktempo.com/?p=556815</id>
-        <link href="https://www.blocktempo.com/ft-memo-jensen-huang-romantic-relationship-alice-huang-nvidia-declines/"/>
-        <updated>2026-11-08T03:17:53.000Z</updated>
-        <summary type="html"><![CDATA[《金融時報》引述知情人士指出，美方一份內部備忘錄寫明黃仁勳與疑似受中國國安部招募的 Alice Huang 有 […]
-黃仁勳也難過美人關？FT：美情資認定他與中國女間諜有戀愛關係，輝達不予置評〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
-        <author>
-            <name>Joe</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[徐明星：請暫時避免從 MEXC 入金 OKX，資金可能被凍結審查]]></title>
-        <id>https://www.blocktempo.com/?p=556808</id>
-        <link href="https://www.blocktempo.com/okx-warns-mexc-deposits-held-risk-review-fincen-order-pending/"/>
-        <updated>2026-11-08T03:05:44.000Z</updated>
-        <summary type="html"><![CDATA[OKX 在 FinCEN 命令生效前就先收緊：用戶從 MEXC 轉入的 USDT 恐被標為潛在風險地址、審查三 […]
-徐明星：請暫時避免從 MEXC 入金 OKX，資金可能被凍結審查〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
-        <author>
-            <name>Joe</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[FBI 探員良心發現自首：偷走 247 萬鎂加密貨幣、曾問 ChatGPT 買酒莊出逃]]></title>
-        <id>https://www.blocktempo.com/?p=556722</id>
-        <link href="https://www.blocktempo.com/fbi-agent-yaroch-guilty-plea-247m-crypto-35-investigations/"/>
-        <updated>2026-11-08T02:51:11.000Z</updated>
-        <summary type="html"><![CDATA[前 FBI 探員 Yaroch 認罪！他從 35 樁聯邦調查的錢包憑證搬走約 247 萬美元，還問 ChatG […]
-FBI 探員良心發現自首：偷走 247 萬鎂加密貨幣、曾問 ChatGPT 買酒莊出逃〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
-        <author>
-            <name>冷麵</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[TeraWulf 挖礦收入崩 69%，但 AI 租賃暴增 774%]]></title>
-        <id>https://www.blocktempo.com/?p=556781</id>
-        <link href="https://www.blocktempo.com/terawulf-q3-bitcoin-mining-revenue-falls-69-hpc-leasing-surges-anthropic/"/>
-        <updated>2026-11-08T02:31:39.000Z</updated>
-        <summary type="html"><![CDATA[週五公布的美國比特幣礦企 TeraWulf 第三季財報，挖礦收入較一年前掉了約 69%，AI 與高階運算租賃收 […]
-TeraWulf 挖礦收入崩 69%，但 AI 租賃暴增 774%〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
-        <author>
-            <name>冷麵</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[幣安財務長 Kaiser Ng 請辭，何一：接班已談了半年、由他接任]]></title>
-        <id>https://www.blocktempo.com/?p=556754</id>
-        <link href="https://www.blocktempo.com/binance-cfo-kaiser-ng-steps-down-justin-yek/"/>
-        <updated>2026-11-08T02:20:44.000Z</updated>
-        <summary type="html"><![CDATA[幣安財務長 Kaiser Ng 五年多任期結束，由 Airwallex 前財務副總裁 Justin Yek 接 […]
-幣安財務長 Kaiser Ng 請辭，何一：接班已談了半年、由他接任〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
-        <author>
-            <name>冷麵</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[比特幣 ETF 單週失血 12.8 億美元：今年由淨流入翻負]]></title>
-        <id>https://www.blocktempo.com/?p=556736</id>
-        <link href="https://www.blocktempo.com/bitcoin-etf-1-28-billion-weekly-outflow-2026-flips-negative/"/>
-        <updated>2026-11-08T01:55:05.000Z</updated>
-        <summary type="html"><![CDATA[美國 12 檔現貨比特幣 ETF 上週淨流出 12.8 億美元，是 6 月底以來最差單週，也讓今年資金流由正翻 […]
-比特幣 ETF 單週失血 12.8 億美元：今年由淨流入翻負〉這篇文章最早發佈於動區BlockTempo《動區動趨-最具影響力的區塊鏈新聞媒體》。]]></summary>
-        <author>
-            <name>冷麵</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Binance users in some European countries told to pull crypto before fees kick in, with accounts closing by year end]]></title>
-        <id>89ed2b5b-6c87-4b4b-ada6-ece119f79759</id>
-        <link href="https://www.coindesk.com/business/2026/11/07/binance-users-in-some-european-countries-told-to-pull-crypto-before-fees-kick-in-with-accounts-closing-by-year-end"/>
-        <updated>2026-11-07T19:13:16.000Z</updated>
-        <summary type="html"><![CDATA[Affected accounts are reportedly set to close on Dec. 31. Users in Spain, France, and Poland say they've received similar notices.]]></summary>
-        <author>
-            <name>Francisco Rodrigues</name>
         </author>
     </entry>
     <entry>
